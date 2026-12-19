@@ -13,10 +13,10 @@ from datetime import date, datetime, timedelta, timezone
 from pathlib import Path
 
 USERNAME = os.environ.get("GITHUB_USERNAME", "abhinavv-13")
-FEATURED_REPOS = ["Q-RETIX-AI", "chopper", "Jobsy"]
+FEATURED_REPOS = ["chopper", "Maply", "Jobsy"]
 DEFAULT_DESCRIPTIONS = {
-    "Q-RETIX-AI": "AI-powered pharmaceutical intelligence platform for drug discovery and clinical research analytics.",
-    "chopper": "Turn long YouTube livestreams into viral 1080p vertical clips with automated facecam tracking and karaoke subtitles.",
+    "chopper": "Turn long YouTube livestreams into 1080p vertical clips with facecam tracking & karaoke subtitles.",
+    "Maply": "Concurrent Puppeteer Google Maps lead extractor with sticky proxies, SQLite WAL & live SSE.",
     "Jobsy": "Real-time LinkedIn and Indeed job extraction workbench powered by Puppeteer and SSE.",
 }
 
@@ -166,7 +166,7 @@ def fetch_repos(username: str) -> list[dict]:
     for name in FEATURED_REPOS:
         raw = by_name.get(name.lower())
         if raw:
-            desc = (raw.get("description") or "").strip() or DEFAULT_DESCRIPTIONS.get(raw["name"], "")
+            desc = DEFAULT_DESCRIPTIONS.get(raw["name"]) or (raw.get("description") or "").strip()
             result.append(
                 {
                     "name": raw["name"],

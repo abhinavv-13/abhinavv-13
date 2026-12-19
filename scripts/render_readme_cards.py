@@ -281,7 +281,7 @@ def render_activity(data: dict) -> None:
     bw = (x1 - x0 - gap * (len(monthly) - 1)) / max(len(monthly), 1)
 
     bars = []
-    base_t = 2.0
+    base_t = 1.9
     for i, m in enumerate(monthly):
         partial = i == len(monthly) - 1
         is_best = m is best and m["count"] > 0
@@ -290,7 +290,7 @@ def render_activity(data: dict) -> None:
         x = x0 + i * (bw + gap)
         fill = PINK if is_best else ("#c9c9c4" if partial or cnt == 0 else INK)
         label = m["label"]
-        delay_b = base_t + 0.25 + i * 0.06
+        delay_b = base_t + 0.30 + i * 0.06
         bars.append(
             f'<rect class="g" {d(delay_b)} x="{x:.1f}" y="{base - bh}" '
             f'width="{bw:.1f}" height="{bh}" rx="4" fill="{fill}"><title>{label}: {cnt}</title></rect>'
@@ -299,7 +299,7 @@ def render_activity(data: dict) -> None:
         )
         if is_best:
             bars.append(
-                f'<text class="p" {d(base_t + 1.05)} x="{x + bw / 2:.1f}" y="{base - bh - 10}" '
+                f'<text class="p" {d(3.15)} x="{x + bw / 2:.1f}" y="{base - bh - 10}" '
                 f'text-anchor="middle" font-family="{MONO}" font-size="11" fill="{PINK}">{cnt:,}</text>'
             )
 
@@ -346,7 +346,7 @@ def render_section_title(left: str, right: str, mode: str) -> None:
     ink = "#e6edf3" if mode == "dark" else INK
     accent = "#ff6fa3" if mode == "dark" else PINK
     body = (
-        f'<text class="r" {d(3.25)} x="4" y="46" font-family="{SERIF}" font-size="38" fill="{ink}">'
+        f'<text class="r" {d(4.40)} x="4" y="46" font-family="{SERIF}" font-size="38" fill="{ink}">'
         f'{escape(left)} <tspan font-style="italic" fill="{accent}">{escape(right)}</tspan></text>'
     )
     write(f"title-coding-{mode}.svg", svg(W, h, body, ["serif", "serif-i"], f"{left} {right}"))
@@ -356,7 +356,7 @@ REPO_W, REPO_H = 286, 184
 
 
 def render_repo_card(i: int, repo: dict, color: str) -> None:
-    delay = 3.35 + i * 0.12
+    delay = 4.60 + i * 0.12
     name = repo["name"]
     desc = repo.get("description") or ""
     lang = repo.get("language") or "Code"
@@ -401,7 +401,7 @@ def render_heatmap(data: dict) -> None:
 
     gx, gy, cell, gap = 42, 92, 12, 3
     step = cell + gap
-    base_t = 3.85
+    base_t = 0.80
 
     cells = []
     labels = []
@@ -422,7 +422,7 @@ def render_heatmap(data: dict) -> None:
                 continue
             lvl = max(0, min(4, int(item.get("level", 0))))
             fill = PINK_RAMP[lvl]
-            delay = base_t + 0.15 + wi * 0.016 + di * 0.008
+            delay = base_t + 0.15 + wi * 0.02 + di * 0.008
             cells.append(
                 f'<rect class="p" {d(delay)} x="{gx + wi * step}" y="{gy + di * step}" '
                 f'width="{cell}" height="{cell}" rx="2.5" fill="{fill}">'
@@ -442,7 +442,7 @@ def render_heatmap(data: dict) -> None:
 <text class="r" {d(base_t)} x="42" y="56" font-family="{SERIF}" font-size="34" fill="{INK}">Every day, <tspan font-style="italic" fill="{PINK}">in pink</tspan></text>
 <text class="f" {d(base_t)} x="{right}" y="54" text-anchor="end" font-family="{MONO}" font-size="12" letter-spacing="1" fill="{MUTED}">REFRESHED DAILY</text>
 {''.join(cells)}
-<g class="f" {d(base_t + 0.9)}>
+<g class="f" {d(2.30)}>
   {''.join(labels)}
   <text x="{legend_x - 8}" y="{gy + 7 * step + 18}" text-anchor="end" font-family="{MONO}" font-size="11" fill="{MUTED}">less</text>
   {legend}
@@ -475,20 +475,20 @@ def main() -> None:
         "BUILD",
         PINK,
         "#ffffff",
-        str(user.get("public_repos", 6)),
+        str(user.get("public_repos", 10)),
         "repos",
-        "Q-RETIX-AI, chopper, Jobsy, and open-source tools.",
-        1.15,
+        "Maply, Hirely, Bunki, Jobsy, Seeksy, chopper, and AI tools.",
+        3.10,
     )
     render_tile(
         "tile-stack.svg",
         "CRAFT",
         SKY_BLUE,
         "#ffffff",
-        str(user.get("total_stars", 3)),
+        str(user.get("total_stars", 4)),
         "stars",
-        "TypeScript, Python, Next.js, FastAPI, LangGraph and n8n.",
-        1.35,
+        "TypeScript, Python, Next.js, Puppeteer, SQLite WAL and SSE.",
+        3.35,
     )
     render_tile(
         "tile-pulse.svg",
@@ -498,7 +498,7 @@ def main() -> None:
         str(data.get("total_contributions", 0)),
         "commits",
         f"{data.get('active_days', 0)} active days on GitHub across the last 12 months.",
-        1.55,
+        3.60,
     )
 
     render_activity(data)

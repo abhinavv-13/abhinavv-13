@@ -1,7 +1,7 @@
 {
   "username": "abhinavv-13",
   "display_name": "joyboy",
-  "generated_at": "2026-12-19T04:36:59Z",
+  "generated_at": "2026-12-19T04:48:48Z",
   "user": {
     "public_repos": 10,
     "followers": 0,
@@ -86,17 +86,8 @@
   },
   "repos": [
     {
-      "name": "Q-RETIX-AI",
-      "description": "AI-powered pharmaceutical intelligence platform for drug discovery and clinical research analytics.",
-      "language": "TypeScript",
-      "stars": 0,
-      "forks": 0,
-      "url": "https://github.com/abhinavv-13/Q-RETIX-AI",
-      "updated_at": "2026-07-05T08:50:28Z"
-    },
-    {
       "name": "chopper",
-      "description": "Turn long YouTube livestreams into viral 1080p vertical clips with automated facecam tracking and karaoke subtitles for free",
+      "description": "Turn long YouTube livestreams into 1080p vertical clips with facecam tracking & karaoke subtitles.",
       "language": "Python",
       "stars": 1,
       "forks": 0,
@@ -104,8 +95,17 @@
       "updated_at": "2026-11-22T13:59:00Z"
     },
     {
+      "name": "Maply",
+      "description": "Concurrent Puppeteer Google Maps lead extractor with sticky proxies, SQLite WAL & live SSE.",
+      "language": "JavaScript",
+      "stars": 0,
+      "forks": 0,
+      "url": "https://github.com/abhinavv-13/Maply",
+      "updated_at": "2026-12-18T13:26:26Z"
+    },
+    {
       "name": "Jobsy",
-      "description": "Real-Time Job Extraction Workbench for LinkedIn and Indeed",
+      "description": "Real-time LinkedIn and Indeed job extraction workbench powered by Puppeteer and SSE.",
       "language": "JavaScript",
       "stars": 1,
       "forks": 0,
