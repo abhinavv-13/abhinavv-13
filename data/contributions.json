@@ -1,17 +1,17 @@
 {
   "username": "abhinavv-13",
   "display_name": "joyboy",
-  "generated_at": "2026-12-26T05:16:44Z",
+  "generated_at": "2026-12-27T05:02:56Z",
   "user": {
     "public_repos": 10,
     "followers": 1,
     "following": 9,
     "total_stars": 6
   },
-  "total_contributions": 3252,
-  "active_days": 363,
+  "total_contributions": 3251,
+  "active_days": 356,
   "current_streak": 0,
-  "longest_streak": 358,
+  "longest_streak": 351,
   "busiest_day": {
     "date": "2026-11-22",
     "count": 21,
@@ -61,7 +61,7 @@
     {
       "month": "2026-09",
       "label": "Sep",
-      "count": 293
+      "count": 292
     },
     {
       "month": "2026-10",
@@ -114,41 +114,6 @@
     }
   ],
   "days": [
-    {
-      "date": "2025-12-21",
-      "count": 10,
-      "level": 3
-    },
-    {
-      "date": "2025-12-22",
-      "count": 12,
-      "level": 3
-    },
-    {
-      "date": "2025-12-23",
-      "count": 7,
-      "level": 2
-    },
-    {
-      "date": "2025-12-24",
-      "count": 8,
-      "level": 2
-    },
-    {
-      "date": "2025-12-25",
-      "count": 7,
-      "level": 2
-    },
-    {
-      "date": "2025-12-26",
-      "count": 6,
-      "level": 2
-    },
-    {
-      "date": "2025-12-27",
-      "count": 8,
-      "level": 2
-    },
     {
       "date": "2025-12-28",
       "count": 7,
@@ -1401,7 +1366,7 @@
     },
     {
       "date": "2026-09-04",
-      "count": 10,
+      "count": 9,
       "level": 3
     },
     {
@@ -1966,6 +1931,11 @@
     },
     {
       "date": "2026-12-26",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2026-12-27",
       "count": 0,
       "level": 0
     }
