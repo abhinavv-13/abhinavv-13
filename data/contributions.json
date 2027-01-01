@@ -1,7 +1,7 @@
 {
   "username": "abhinavv-13",
   "display_name": "joyboy",
-  "generated_at": "2026-12-31T05:43:09Z",
+  "generated_at": "2027-01-01T06:02:17Z",
   "user": {
     "public_repos": 10,
     "followers": 1,
@@ -18,11 +18,6 @@
     "label": "Nov 22"
   },
   "months": [
-    {
-      "month": "2026-01",
-      "label": "Jan",
-      "count": 251
-    },
     {
       "month": "2026-02",
       "label": "Feb",
@@ -77,6 +72,11 @@
       "month": "2026-12",
       "label": "Dec",
       "count": 168
+    },
+    {
+      "month": "2027-01",
+      "label": "Jan",
+      "count": 0
     }
   ],
   "best_month": {
@@ -1956,6 +1956,11 @@
     },
     {
       "date": "2026-12-31",
+      "count": 0,
+      "level": 0
+    },
+    {
+      "date": "2027-01-01",
       "count": 0,
       "level": 0
     }
